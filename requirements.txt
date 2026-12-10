@@ -1,0 +1,10 @@
+# analysis and simulator
+python>=3.11
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+statsmodels>=0.14
+matplotlib>=3.8
+cma==4.6.0   # version on the recomputation machine; the version used in the main run is listed in README
+# authors' QCE code and the estimator check only (separate environment)
+# qiskit==1.1.2

@@ -1,0 +1,26 @@
+{
+ "C-SA|maxcut3": {
+  "sa_t0": 0.0625,
+  "sa_t1": 0.001
+ },
+ "C-SA|sk": {
+  "sa_t0": 0.25,
+  "sa_t1": 0.001
+ },
+ "C-SA|setpart": {
+  "sa_t0": 0.25,
+  "sa_t1": 0.001
+ },
+ "C-TABU|maxcut3": {
+  "tabu_tenure_frac": 0.1,
+  "tabu_restart_mult": 0.125
+ },
+ "C-TABU|sk": {
+  "tabu_tenure_frac": 0.1,
+  "tabu_restart_mult": 0.125
+ },
+ "C-TABU|setpart": {
+  "tabu_tenure_frac": 0.5,
+  "tabu_restart_mult": 1
+ }
+}

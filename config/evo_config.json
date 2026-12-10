@@ -1,0 +1,109 @@
+{
+ "configs": [
+  {
+   "mu": 8,
+   "lam": 8,
+   "alpha": 0.1,
+   "tourn": 2,
+   "mut_scale": 1.0
+  },
+  {
+   "mu": 4,
+   "lam": 8,
+   "alpha": 0.5,
+   "tourn": 3,
+   "mut_scale": 1.0
+  },
+  {
+   "mu": 16,
+   "lam": 16,
+   "alpha": 0.5,
+   "tourn": 2,
+   "mut_scale": 2.0
+  },
+  {
+   "mu": 16,
+   "lam": 8,
+   "alpha": 0.25,
+   "tourn": 4,
+   "mut_scale": 2.0
+  },
+  {
+   "mu": 4,
+   "lam": 8,
+   "alpha": 0.5,
+   "tourn": 4,
+   "mut_scale": 0.5
+  },
+  {
+   "mu": 16,
+   "lam": 4,
+   "alpha": 0.1,
+   "tourn": 4,
+   "mut_scale": 0.5
+  },
+  {
+   "mu": 8,
+   "lam": 4,
+   "alpha": 0.1,
+   "tourn": 4,
+   "mut_scale": 0.5
+  },
+  {
+   "mu": 16,
+   "lam": 16,
+   "alpha": 0.5,
+   "tourn": 2,
+   "mut_scale": 0.5
+  },
+  {
+   "mu": 8,
+   "lam": 4,
+   "alpha": 0.1,
+   "tourn": 3,
+   "mut_scale": 2.0
+  },
+  {
+   "mu": 4,
+   "lam": 8,
+   "alpha": 0.1,
+   "tourn": 4,
+   "mut_scale": 2.0
+  },
+  {
+   "mu": 8,
+   "lam": 16,
+   "alpha": 0.05,
+   "tourn": 2,
+   "mut_scale": 2.0
+  },
+  {
+   "mu": 4,
+   "lam": 4,
+   "alpha": 0.5,
+   "tourn": 3,
+   "mut_scale": 2.0
+  }
+ ],
+ "chosen": {
+  "Q-EVO-FREE": {
+   "maxcut3": 0,
+   "setpart": 6,
+   "sk": 9
+  },
+  "Q-EVO-QAOA": {
+   "maxcut3": 4,
+   "setpart": 4,
+   "sk": 4
+  },
+  "Q-EVO-WARM": {
+   "maxcut3": 0,
+   "setpart": 5,
+   "sk": 0
+  }
+ },
+ "base_sha256": "f5dbd8ed1511cb3832c4dc98e704dca509054f73bd06bc05f9a15d6150b8e95a",
+ "protocol": "12 configurations per arm (config 0 = v2 engine); maxcut3/sk N=12,14 seeds 100-109; setpart 8.x,10.x seeds 100-102; 64 shots; budget 16*2^N; stop at optimum; criterion median samples-to-optimum/2^N, ties broken by mean log2 (censored = 64)",
+ "sha256": "91f309d9f9939b89c0e759995f9ce8b671a558ce7f9a20c9b4673f41006f3b5f",
+ "frozen_at": "2026-12-04 00:17:56"
+}

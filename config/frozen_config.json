@@ -1,0 +1,70 @@
+{
+ "cfg": {
+  "alpha": 0.1,
+  "ga_mu": {
+   "maxcut3": 8,
+   "setpart": 8,
+   "sk": 8
+  },
+  "ga_pc": {
+   "maxcut3": 1.0,
+   "setpart": 0.5,
+   "sk": 1.0
+  },
+  "lam": 8,
+  "mu": 8,
+  "qce_offspring": 4,
+  "ramp_delta": {
+   "maxcut3": 1.125,
+   "setpart": 1.125,
+   "sk": 0.875
+  },
+  "ramp_depth": 3,
+  "sa_t0": {
+   "maxcut3": 0.5,
+   "setpart": 0.5,
+   "sk": 0.5
+  },
+  "sa_t1": {
+   "maxcut3": 0.01,
+   "setpart": 0.01,
+   "sk": 0.01
+  },
+  "tabu_restart_mult": {
+   "maxcut3": 1,
+   "setpart": 1,
+   "sk": 1
+  },
+  "tabu_tenure_frac": {
+   "maxcut3": 0.25,
+   "setpart": 0.5,
+   "sk": 0.25
+  },
+  "tourn": 2
+ },
+ "chosen_index": {
+  "C-GA": {
+   "maxcut3": 2,
+   "setpart": 0,
+   "sk": 2
+  },
+  "C-SA": {
+   "maxcut3": 0,
+   "setpart": 0,
+   "sk": 0
+  },
+  "C-TABU": {
+   "maxcut3": 4,
+   "setpart": 8,
+   "sk": 4
+  },
+  "Q-FIX-RAMP": {
+   "maxcut3": 7,
+   "setpart": 7,
+   "sk": 5
+  }
+ },
+ "frozen_at": "2026-11-18 10:29:01",
+ "sha256": "f5dbd8ed1511cb3832c4dc98e704dca509054f73bd06bc05f9a15d6150b8e95a",
+ "tuning_protocol": "12 configurations per method; tuning instances: maxcut3/sk N=12,14 seeds 100-109; setpart 8.x and 10.x seeds 100-102; criterion median samples-to-optimum/2^N at 64 shots, budget 16*2^N, stop at optimum"
+}
